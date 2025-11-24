@@ -219,7 +219,10 @@ NEXT_PUBLIC_WS_URL=your-websocket-url
 
 | Desktop View | Tablet View | Mobile View |
 |:------------:|:-----------:|:-----------:|
-| ![Desktop View](https://link.com) | ![Tablet View](https://link.com) | ![Mobile View](https://link.com) |
+| ![Desktop View](<img width="1864" height="983" alt="image" src="https://github.com/user-attachments/assets/010e8270-11d6-441e-925c-429bf6312a88" />
+) | ![Tablet View](<img width="827" height="921" alt="image" src="https://github.com/user-attachments/assets/b3920c1d-85aa-4ec5-b3ba-580fc303948e" />
+) | ![Mobile View](<img width="434" height="920" alt="image" src="https://github.com/user-attachments/assets/8e5b1a3a-6a7c-4f68-9faf-4baf9b642d2f" />
+) |
 
 
 ## Documentation
